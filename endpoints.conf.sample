@@ -1,0 +1,34 @@
+# =============================================================
+#  endpoints.conf.sample — probe-sh sample configuration
+#
+#  Copy this file to endpoints.conf and replace the entries
+#  with your own endpoints:
+#
+#    cp endpoints.conf.sample endpoints.conf
+#
+#  Rules:
+#    - One endpoint per line
+#    - Lines starting with # are treated as comments
+#    - Blank lines are ignored
+#    - Both http:// and https:// are supported
+# =============================================================
+
+
+# --- Social Media ---
+https://www.instagram.com
+https://www.reddit.com
+https://www.github.com
+
+# --- Search & Productivity ---
+https://www.google.com
+https://www.wikipedia.org
+https://www.notion.so
+
+# --- Video & Streaming ---
+https://www.youtube.com
+https://www.twitch.tv
+
+# --- DOWN (fake domains for testing [DOWN] output) ---
+https://www.thiswebsitedoesnotexistatall.com
+https://www.fakeservice-prod-api.io
+https://www.definitely-not-a-real-site.net
